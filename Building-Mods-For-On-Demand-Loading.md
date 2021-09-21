@@ -4,6 +4,7 @@ On-Demand loading allows large assets to only be loaded the moment players need 
 ## Key Requirements for On-Demand Loading
 - Data and Late bundles should be treated as pairs. For every late bundle, there must be a matching data bundle
 - Late bundles must have the same file name as the matching data bundle, but with 'late_' as a prefix in the name
+- You should absolutely build your asset bundles using LZ4 compression, *not LZMA!*. If you use LZMA, there will be significant delay between spawning items and having them appear
 
 ![Files](https://raw.githubusercontent.com/devyndamonster/OtherLoader/stratum_port/Docs/bundles.png)
 
