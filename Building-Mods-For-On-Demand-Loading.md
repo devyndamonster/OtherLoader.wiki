@@ -18,3 +18,37 @@ Below is an example of what contents belong in the data bundle. You can put pret
 Below is an example of what contents belong in the late bundle. Prefabs, audio, textures, materials, and any other large assets belong in this bundle. Also, notice that the bundle has the prefix 'late_' in it's name, but otherwise has the same name as the matching data bundle.
 
 ![Files](https://raw.githubusercontent.com/devyndamonster/OtherLoader/stratum_port/Docs/late.png)
+
+## Packaging for Stratum
+You can find info on building your stratum mod [Here](https://h3vr-modding.github.io/Mason/quickstart.html)
+
+After placing your asset bundles into a resources folder within your mod, your stratum mod should look something like this:
+
+![Files](https://raw.githubusercontent.com/devyndamonster/OtherLoader/stratum_port/Docs/folder.PNG)
+
+All that's left is to create your `project.yaml` file, which controls how your asset bundles are loaded. You can see an example of this below.
+
+#### Notes About Your `project.yaml` File
+
+- You should use the `sequential: true` tag as seen below. This makes it so that data bundles always load before the late bundles
+
+```yaml
+version: 1
+dependencies:
+  hard:
+    h3vr.otherloader: 1.0.0
+assets:
+  runtime:
+    sequential: true
+    nested:
+      - assets:
+        - path: highdef_*
+          plugin: h3vr.otherloader
+          loader: item_data
+      - assets:
+        - path: late_*
+          plugin: h3vr.otherloader
+          loader: item_first_late
+```
+
+
