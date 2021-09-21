@@ -9,12 +9,12 @@ On-Demand loading allows large assets to only be loaded the moment players need 
 
 ## Building The Bundles
 
-#### The Data Bundle
+### The Data Bundle
 Below is an example of what contents belong in the data bundle. You can put pretty much everything in these bundles except for the prefabs, audio, textures, materials, and any other large assets.
 
 ![Files](https://raw.githubusercontent.com/devyndamonster/OtherLoader/stratum_port/Docs/data.png)
 
-#### The Late Bundle
+### The Late Bundle
 Below is an example of what contents belong in the late bundle. Prefabs, audio, textures, materials, and any other large assets belong in this bundle. Also, notice that the bundle has the prefix 'late_' in it's name, but otherwise has the same name as the matching data bundle.
 
 ![Files](https://raw.githubusercontent.com/devyndamonster/OtherLoader/stratum_port/Docs/late.png)
@@ -28,7 +28,7 @@ After placing your asset bundles into a resources folder within your mod, your s
 
 All that's left is to create your `project.yaml` file, which controls how your asset bundles are loaded. You can see an example of this below.
 
-#### Notes About Your `project.yaml` File
+### Notes About Your `project.yaml` File
 
 - You should use the `sequential: true` tag as seen below. This makes it so that data bundles always load before the late bundles
 
