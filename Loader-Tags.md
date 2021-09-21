@@ -47,14 +47,7 @@ assets:
           loader: item_first_late
 ```
 
-#### Notes
-- You should use the `sequential=true` tag in the `project.yaml` file. See above for example
-- Both the `item_data` and `item_[order]_late` bundles need a copy of each FVRObject
-    - In `item_[order]_late` bundles, the FVRObjects are linked to the items directly (placed in the object wrapper field)
-    - In `item_data` bundles, there must be a copy of the FVRObjects, which get linked indirectly through the ItemID
-- Treat the two bundle types as pairs. For each `item_data` bundle, there should be a paired `item_[order]_late` bundle
-- `item_[order]_late` bundles must have the same file name as their `item_data` pair, with "late_" added to the front
-    - Ex. "glock" paired with "late_glock"
+#### For more info on building you mod for On-Demand loading, see [this wiki page!](https://github.com/devyndamonster/OtherLoader/wiki/Building-Mods-For-On-Demand-Loading)
 
 &nbsp;
 ---
