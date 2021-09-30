@@ -1,5 +1,3 @@
-[page under construction]
-
 ## On-Demand Load Style (*NEW!*)
 #### Load Tags
 > `item_data` 
