@@ -21,13 +21,31 @@ Below is an example of what contents belong in the late bundle. Prefabs, audio, 
 ![Files](https://raw.githubusercontent.com/devyndamonster/OtherLoader/stratum_port/Docs/late.png)
 
 ## Packaging for Stratum
-You can find info on building your stratum mod [Here](https://h3vr-modding.github.io/Mason/quickstart.html)
+[You can find info on building your stratum mod here](https://h3vr-modding.github.io/Mason/quickstart.html)
+
+Here is an example of how the folder structure for a stratum mod may look if you intend to upload your mod to Thunderstore:
+
+```
+mod.zip/
+  plugins/
+    resources/
+      highdef_*
+      late_*
+    boostrap.dll
+    config.yaml
+    project.yaml
+  icon.png
+  manifest.json
+  README.md
+```
 
 After placing your asset bundles into a resources folder within your mod, your stratum mod should look something like this:
 
-![Files](https://raw.githubusercontent.com/devyndamonster/OtherLoader/stratum_port/Docs/folder.PNG)
+![Files](https://raw.githubusercontent.com/devyndamonster/OtherLoader/master/Docs/folder_structure.png)
 
 All that's left is to create your `project.yaml` file, which controls how your asset bundles are loaded. You can see an example of this below.
+
+
 
 ### Notes About Your `project.yaml` File
 
