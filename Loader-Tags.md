@@ -94,3 +94,31 @@ assets:
           plugin: h3vr.otherloader
           loader: item_last
 ```
+
+## Other Load Tags
+
+> `assembly` 
+>
+> Loads a given assembly file during the setup stage
+
+&nbsp;
+
+#### Example `project.yaml` File with assembly loading
+
+```yaml
+dependencies:
+  hard:
+    h3vr.otherloader: 1.0.0
+assets:
+  setup:
+    - path: Schockhammer.dll
+      plugin: h3vr.otherloader
+      loader: assembly
+  runtime:
+    nested:
+    - assets:
+      - path: w2_schockhammer
+        plugin: h3vr.otherloader
+        loader: item
+```
+   
